@@ -1,4 +1,4 @@
-# Projects
+# Product
 
 Project is the main focus of the application. A project has the following attributes:
 - **Base Attributes**:
@@ -24,6 +24,20 @@ Project has following phases:
   - **Testing**: Ensure the software functions correctly and meets requirements.
   - **Deployment Phase**: Release the software for real-world use.
   - **Maintenance**: Support, update and improve software after release.
+
+## Contributors
+Contributors are the users who are built the application. All of the contributor must have role. A contributor can have the following roles:
+  - **Product Owner**: Main contributor, who is responsible for the project.
+  - **Developer**: Developer of the project. Responsible for technical decisions.
+  - **Tester**: Tester of the project.
+  - **Architect**: Tester of the project.
+
+A project can have multiple contributes with the same role. One user can have multiple roles.
+Next to the role extra information also can be written about the contributor.
+
+## Stakeholders
+Stakeholders are the external users who are interested in the projects. A stakeholder can have a role. The following roles are available:
+  - **Business Analyst**: 
 
 ## Phases
 ```mermaid
