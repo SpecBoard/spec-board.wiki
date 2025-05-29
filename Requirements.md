@@ -23,3 +23,40 @@ Project has following phases:
   - **Testing**: Ensure the software functions correctly and meets requirements.
   - **Deployment Phase**: Release the software for real-world use.
   - **Maintenance**: Support, update and improve software after release.
+
+## Phases
+```mermaid
+---
+title: Project Phase Flow
+---
+stateDiagram-v2
+  direction LR 
+
+  classDef phase color:#333333
+  classDef planning fill:#87CEEB
+  classDef design fill:#C8A2C8
+  classDef development fill:#98FB98
+  classDef testing fill:#FFDAB9
+  classDef deployment fill:#FF6347
+  classDef maintenance fill:#D3D3D3
+  classDef outOfSupport fill:#595959
+
+  [*] --> Planning
+  Planning --> Design
+  Design --> Development
+  Development --> Testing
+  Testing --> Deployment
+  Deployment --> Maintenance
+  Maintenance --> OutOfSupport
+  OutOfSupport--> [*]
+
+  class Planning phase planning
+  class Design phase design
+  class Development phase development
+  class Testing phase testing
+  class Deployment phase deployment
+  class Maintenance phase maintenance
+  class OutOfSupport phase maintenance
+
+  OutOfSupport: Out of Support
+```
