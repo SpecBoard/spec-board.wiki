@@ -1,48 +1,65 @@
 # Product
 
-Project is the main focus of the application. A project has the following attributes:
+Product is the main focus of the application. A product has the following attributes:
 - **Base Attributes**:
-  - **Key**: Unique identifier of the project.
-  - **Name**: Readable name of the project.
+  - **Key**: Unique identifier of the product.
+  - **Name**: Readable name of the product.
   - **Logo**: Logo of the application.
 
 - **Attributes**
-  - **Goal**: Describe the goal of the project.
-  - **Scope**: Defines the scope of the project.
+  - **Goal**: Describe the goal of the product.
+  - **Scope**: Defines the scope of the product.
   - **Contributors**: Group of people how actively build and execute the development process.
-  - **Stakeholders**: External members of the project.
+  - **Stakeholders**: External members of the product.
   - **Features**: Detailed list of features, user needs and, technical specification.
-  - **Timeline**: A schedule with estimated deadlines and development phases.
   - **Risks**: Risk with its mitigation plan.
   - **Versions**: Used for tracking the different releases. Also can be used for planning contains of the next release.
 
+Product has following stages:
+  - **Active**: The product is actively supported, maintained and developed.
+  - **End of Life**: The product is not supported anymore.
 
-Project has following phases:
-  - **Planning**: Initial phase of the project. Goal is define objectives, scopes, requirement and risks.
-  - **Design**: Develop architectural and technical blueprints for the project.
-  - **Development**: Implement project functionality.
-  - **Testing**: Ensure the software functions correctly and meets requirements.
-  - **Deployment Phase**: Release the software for real-world use.
-  - **Maintenance**: Support, update and improve software after release.
+Initiale release is created when the product is created.
 
 ## Contributors
 Contributors are the users who are built the application. All of the contributor must have role. A contributor can have the following roles:
-  - **Product Owner**: Main contributor, who is responsible for the project.
-  - **Developer**: Developer of the project. Responsible for technical decisions.
-  - **Tester**: Tester of the project.
-  - **Architect**: Tester of the project.
+  - **Product Owner**: Main contributor, who is responsible for the product.
+  - **Developer**: Developer of the product. Responsible for technical decisions.
+  - **QA Engineer**: Tester of the product.
+  - **Architect**: Tester of the product.
 
-A project can have multiple contributes with the same role. One user can have multiple roles.
+A product can have multiple contributes with the same role. One user can have multiple roles.
 Next to the role extra information also can be written about the contributor.
 
 ## Stakeholders
-Stakeholders are the external users who are interested in the projects. A stakeholder can have a role. The following roles are available:
-  - **Business Analyst**: 
+Stakeholders are the external users who are interested in the products. A stakeholder can have a role. The following roles are available:
+  - **Business Analyst**
+  - **End User**
+  - **Customer**
+
+## Releases
+Releases describe the milestones where the application is released. Release has the following attributes:
+  - **Phase**: Current phase of the release.
+  - **Scope**: Scope of the release. Contains features, bugs, improvments and changes.
+  - **Number**: Generated automatically according to semver or defined manually.
+  - **Versions**: Including, test versions, release candidates for testing purposes and final version.
+
+A release has following phases:
+  - **Planning**: Initial phase of the product. Goal is define objectives, scopes, requirement and risks.
+  - **Design**: Develop architectural and technical blueprints for the product.
+  - **Development**: Implement product functionality.
+  - **Testing**: Ensure the software functions correctly and meets requirements.
+  - **Deployment Phase**: Release the software for real-world use.
+  - **Maintenance**: Support, update and improve software after release.
+  - **End of Life**: Ouf of support.
+
+A stakeholder can be defined as approver for different attributes in different product phases.
+Also extra information can be assign to a stakeholder.
 
 ## Phases
 ```mermaid
 ---
-title: Project Phase Flow
+title: Release Phase Flow
 ---
 stateDiagram-v2
   direction LR 
@@ -77,7 +94,7 @@ stateDiagram-v2
 ```
 
 ## :large_blue_circle: Planning Phase
-Initialize phase of the project. In this phase the following attributes needs to be defined:
+Initialize phase of the product. In this phase the following attributes needs to be defined:
   - **Goal**
   - **Scope**
   - **Contributors**
@@ -88,16 +105,42 @@ Initialize phase of the project. In this phase the following attributes needs to
 
 Besides the attributes above the first feature set of the first version needs to planned.
 
-If every attributes is defined and accepted by the members, the project can be moved to the design phase.
+If every attributes is defined and accepted by the defined contributors and stakeholders, the product can be moved to the design phase.
 
 ## :purple_circle: Design Phase
+In the design phase the following attributes needs to be defined:
+  - **Requirements**: Finalizing the requirement via refinements. Clarify the questions.
+  - **Use Cases**: Use cases must be defined and clearifed.
+  - **Architecture**: Arhitecture must be designed and validated.
+
+In design phase the developers can initiate refinement sessions to talk about the requirements and understand those. Also developers are capable to add questions to the requirements. That questions must be clairifed before the product goes to development phase.
+
+The requirements and use cases must be accepted by the Product Owner, Developers and QA Engineers.
+
+The dependency between the features needs to identified.
+
+> [!NOTE]
+> Improvment Possibilites:
+>   - Integrate example mapping technic
+>   - Integrate issue trackers (e.g. JIRA, Azure Devops...)
 
 ## :green_circle: Development Phase
+The progress of the development is tracked by the features. A development is ready if every feature has been implemented.
 
 ## :orange_circle: Testing Phase
+Following tests can be scheduled:
+  - **Functional Tests**: Text executed according to use cases.
+  - **UAT Tests** : Test executed by key users.
+
+UAT tests can be prerequests of a deployment. UAT tests are scheduled by the Product Owner.
 
 ## :red_circle: Deployment Phase
+Deployment can be scheduled by the Product Owner. UAT tests can be prerequestis of a deployment.
+A deployment is always running in a environment. The environment needs to be defined before the deployment.
 
 ## :white_circle: Maintenance Phase
 
+
 ## :black_circle: Out of Support Phase
+
+## Version
