@@ -276,9 +276,9 @@ Bugs has following attributes:
     - **Major**
     - **Minor**
   - **Status**:
-    - **New**: Bug is reported
-    - **Confirmed**: QA and developers validate that the issue exists
-    - **In Progress**: Fixing is ongoing
+    - **New**: Bug is reported.
+    - **Confirmed**: QA and developers validate that the issue exists.
+    - **In Progress**: Fixing is ongoing.
     - **Fixed**: Developer resolves the issue but needs verification.
     - **Verified**: QA confirms that the bug is fixed.
     - **Closed**: Bug is officially resolved.
@@ -316,3 +316,10 @@ stateDiagram-v2
   class Closed status closed
   class Reopened status reopened
 ```
+
+# Authorization
+Every needs to be authorized for getting the data. Authorization only can work via external sources. The followings are supported:
+  - **Microsoft**
+  - **Google**
+  - **GitHub**
+  - **GitLab**
