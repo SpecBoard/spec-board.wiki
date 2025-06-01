@@ -13,7 +13,7 @@ Product is the main focus of the application. A product has the following attrib
   - **Stakeholders**: External members of the product.
   - **Features**: Detailed list of features, user needs and, technical specification.
   - **Risks**: Risk with its mitigation plan.
-  - **Versions**: Used for tracking the different releases. Also can be used for planning contains of the next release.
+  - **Releases**: Used for tracking the different releases. Also can be used for planning contains of the next release.
   - **Non-Functional Requirements**: Non functional related requirements. (e.g. response times...)
 
 Product has following stages:
